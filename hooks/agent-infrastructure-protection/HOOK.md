@@ -12,3 +12,7 @@ Use this hook to enforce infrastructure safety boundaries before tool execution.
 ## Entry Point
 
 - `agent-infrastructure-protection.js`
+
+## Machine Manifest
+
+- `HOOK.json` (authoritative machine-readable metadata)

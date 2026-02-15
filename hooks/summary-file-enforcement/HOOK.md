@@ -12,3 +12,7 @@ Use this hook to ensure summary-like output files are written into expected proj
 ## Entry Point
 
 - `summary-file-enforcement.js`
+
+## Machine Manifest
+
+- `HOOK.json` (authoritative machine-readable metadata)

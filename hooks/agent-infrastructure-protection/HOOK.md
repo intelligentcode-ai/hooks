@@ -1,7 +1,7 @@
 ---
 name: agent-infrastructure-protection
 description: PreToolUse safety hook that blocks destructive infrastructure and shell operations by policy, with exceptions for approved documentation and safe workflows.
-version: 11.0.1
+version: 11.1.0
 targets: [claude, gemini]
 ---
 

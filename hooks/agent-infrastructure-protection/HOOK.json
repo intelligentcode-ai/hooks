@@ -1,0 +1,25 @@
+{
+  "name": "agent-infrastructure-protection",
+  "description": "PreToolUse safety hook that blocks destructive infrastructure and shell operations by policy, with exceptions for approved documentation and safe workflows.",
+  "version": "11.1.0",
+  "compatibleTargets": [
+    "claude",
+    "gemini"
+  ],
+  "registrations": {
+    "claude": [
+      {
+        "event": "PreToolUse",
+        "matcher": "^(BashTool|Bash)$",
+        "command": "agent-infrastructure-protection.js"
+      }
+    ],
+    "gemini": [
+      {
+        "event": "PreToolUse",
+        "matcher": "^(BashTool|Bash)$",
+        "command": "agent-infrastructure-protection.js"
+      }
+    ]
+  }
+}

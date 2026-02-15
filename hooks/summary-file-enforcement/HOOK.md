@@ -1,7 +1,7 @@
 ---
 name: summary-file-enforcement
 description: PreToolUse hook that enforces summary/report file placement and naming, preventing accidental writes into restricted paths.
-version: 11.0.1
+version: 11.1.0
 targets: [claude, gemini]
 ---
 
@@ -12,3 +12,7 @@ Use this hook to ensure summary-like output files are written into expected proj
 ## Entry Point
 
 - `summary-file-enforcement.js`
+
+## Machine Manifest
+
+- `HOOK.json` (authoritative machine-readable metadata)
